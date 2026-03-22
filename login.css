@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.login-form-container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.image-overlay-container {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url('images/12017.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.text-primary {
+    color: #5c6bc0 !important;
+}
+
+.form-control {
+    border-radius: 6px;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #5c6bc0;
+    box-shadow: 0 0 6px rgba(92, 107, 192, 0.4);
+    outline: none;
+}
+
+.btn-outline-secondary {
+    border-radius: 6px;
+    padding: 8px 20px;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #5c6bc0;
+    color: #ffffff;
+    border-color: #5c6bc0;
+}
+
+.hidden {
+    display: none;
+}
+
+#error {
+    color: #dc3545;
+    font-size: 14px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#success {
+    color: #198754;
+    font-size: 14px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
